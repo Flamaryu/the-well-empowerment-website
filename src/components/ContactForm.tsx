@@ -47,8 +47,7 @@ export const ContactForm: React.FC = () => {
 
         <div className="max-w-3xl mx-auto">
           {/* Main Card */}
-          <div className="bg-white dark:bg-stone-900/80 border border-stone-200 dark:border-stone-850 p-8 sm:p-10 rounded-2xl shadow-xl backdrop-blur-md">
-            
+          <div className="bg-white dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 p-8 sm:p-10 rounded-2xl shadow-xl backdrop-blur-md">
             {status === "success" ? (
               // Success Screen
               <div className="text-center py-8 space-y-6 animate-fade-in">

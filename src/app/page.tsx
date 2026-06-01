@@ -37,7 +37,7 @@ export default function Home() {
       <header
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-white/80 dark:bg-stone-950/80 backdrop-blur-md py-4 shadow-sm border-b border-stone-200/50 dark:border-stone-850/50"
+            ? "bg-white/80 dark:bg-stone-950/80 backdrop-blur-md py-4 shadow-sm border-b border-stone-200/50 dark:border-stone-800/50"
             : "bg-transparent py-6 border-b border-transparent"
         }`}
       >
@@ -82,7 +82,7 @@ export default function Home() {
             <Link
               href="/v2"
               className={`text-sm font-bold transition-colors duration-200 ${
-                isScrolled ? "text-amber-600 hover:text-amber-700" : "text-amber-450 hover:text-amber-350"
+                isScrolled ? "text-amber-600 hover:text-amber-700" : "text-amber-400 hover:text-amber-300"
               }`}
             >
               Try Version 2 →

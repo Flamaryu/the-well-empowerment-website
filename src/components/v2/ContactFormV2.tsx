@@ -33,7 +33,7 @@ export const ContactFormV2: React.FC = () => {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-rose-500 bg-rose-500/10 px-4 py-1.5 rounded-full border-2 border-rose-450/20">
+          <span className="text-xs font-bold uppercase tracking-widest text-rose-500 bg-rose-500/10 px-4 py-1.5 rounded-full border-2 border-rose-400/20">
             Let's Collaborate
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight">
@@ -42,17 +42,17 @@ export const ContactFormV2: React.FC = () => {
           <p className="text-stone-605 dark:text-stone-400 text-sm sm:text-base font-semibold max-w-xl mx-auto uppercase tracking-wide">
             Seek Support, Join as a Volunteer, or Sponsor our Event.
           </p>
-          <div className="h-1.5 w-16 bg-gradient-to-r from-emerald-700 to-rose-455 mx-auto rounded-full mt-3"></div>
+          <div className="h-1.5 w-16 bg-gradient-to-r from-emerald-700 to-rose-500 mx-auto rounded-full mt-3"></div>
         </div>
 
         <div className="max-w-3xl mx-auto">
           {/* Main Bolder Card */}
-          <div className="bg-white dark:bg-stone-950 border-2 border-stone-250 dark:border-stone-850 p-8 sm:p-12 rounded-2xl shadow-xl">
+          <div className="bg-white dark:bg-stone-950 border-2 border-stone-200 dark:border-stone-800 p-8 sm:p-12 rounded-2xl shadow-xl">
             
             {status === "success" ? (
               // Success Screen
               <div className="text-center py-8 space-y-6 animate-fade-in">
-                <div className="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border-2 border-emerald-500/30 text-emerald-600 dark:text-emerald-450">
+                <div className="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border-2 border-emerald-500/30 text-emerald-600 dark:text-emerald-400">
                   <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" strokeWidth="3" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                   </svg>
@@ -177,7 +177,7 @@ export const ContactFormV2: React.FC = () => {
                     <label htmlFor="message" className="block text-xs font-bold uppercase tracking-widest text-stone-600 dark:text-stone-400">
                       Tell us more
                     </label>
-                    <span className="text-xs text-stone-450 dark:text-stone-500 font-bold uppercase tracking-wide">Optional</span>
+                    <span className="text-xs text-stone-400 dark:text-stone-500 font-bold uppercase tracking-wide">Optional</span>
                   </div>
                   <textarea
                     id="message"

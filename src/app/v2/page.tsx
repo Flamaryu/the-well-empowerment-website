@@ -38,7 +38,7 @@ export default function HomeV2() {
       <header
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-white/80 dark:bg-stone-950/80 backdrop-blur-md py-4 shadow-sm border-b border-stone-200/50 dark:border-stone-850/50"
+            ? "bg-white/80 dark:bg-stone-950/80 backdrop-blur-md py-4 shadow-sm border-b border-stone-200/50 dark:border-stone-800/50"
             : "bg-transparent py-6 border-b border-transparent"
         }`}
       >

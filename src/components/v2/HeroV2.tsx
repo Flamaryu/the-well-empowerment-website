@@ -26,8 +26,8 @@ export const HeroV2: React.FC = () => {
           <div className="lg:col-span-6 space-y-8 text-center lg:text-left z-20">
             
             {/* Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 border-emerald-700/20 bg-emerald-500/5 text-emerald-800 dark:text-emerald-350 text-xs sm:text-sm font-extrabold tracking-widest uppercase">
-              <span className="flex h-2.5 w-2.5 rounded-full bg-rose-450 animate-pulse"></span>
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 border-emerald-700/20 bg-emerald-500/5 text-emerald-800 dark:text-emerald-300 text-xs sm:text-sm font-extrabold tracking-widest uppercase">
+              <span className="flex h-2.5 w-2.5 rounded-full bg-rose-400 animate-pulse"></span>
               Join the Movement
             </div>
 
@@ -72,18 +72,18 @@ export const HeroV2: React.FC = () => {
             </div>
 
             {/* Impact numbers showing inclusive focus */}
-            <div className="grid grid-cols-3 gap-4 pt-8 border-t border-stone-200 dark:border-stone-850 max-w-md mx-auto lg:mx-0">
+            <div className="grid grid-cols-3 gap-4 pt-8 border-t border-stone-200 dark:border-stone-800 max-w-md mx-auto lg:mx-0">
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-emerald-700 dark:text-emerald-400">1.5k+</div>
-                <div className="text-xs font-bold text-stone-550 dark:text-stone-400 uppercase tracking-wider">Lives Lifted</div>
+                <div className="text-xs font-bold text-stone-500 dark:text-stone-400 uppercase tracking-wider">Lives Lifted</div>
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-rose-500 dark:text-rose-400">50% / 50%</div>
-                <div className="text-xs font-bold text-stone-555 dark:text-stone-400 uppercase tracking-wider">Men / Women</div>
+                <div className="text-xs font-bold text-stone-500 dark:text-stone-400 uppercase tracking-wider">Men / Women</div>
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-stone-900 dark:text-stone-50">12+</div>
-                <div className="text-xs font-bold text-stone-555 dark:text-stone-400 uppercase tracking-wider">Active Cities</div>
+                <div className="text-xs font-bold text-stone-500 dark:text-stone-400 uppercase tracking-wider">Active Cities</div>
               </div>
             </div>
 

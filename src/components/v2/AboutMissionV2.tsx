@@ -34,7 +34,7 @@ export const AboutMissionV2: React.FC = () => {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 dark:text-emerald-450 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
+          <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
             Our Purpose & Vision
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-stone-900 dark:text-stone-50">
@@ -43,7 +43,7 @@ export const AboutMissionV2: React.FC = () => {
           <p className="text-stone-600 dark:text-stone-400 text-sm sm:text-base font-semibold max-w-xl mx-auto uppercase tracking-wide">
             Empowering community men and women to stand tall together.
           </p>
-          <div className="h-1.5 w-16 bg-gradient-to-r from-emerald-700 to-rose-455 mx-auto rounded-full mt-4"></div>
+          <div className="h-1.5 w-16 bg-gradient-to-r from-emerald-700 to-rose-500 mx-auto rounded-full mt-4"></div>
         </div>
 
         {/* Bolder, High-Contrast Layout split */}
@@ -64,7 +64,7 @@ export const AboutMissionV2: React.FC = () => {
 
             {/* Mission statement display with color block */}
             <div className="bg-rose-500/5 border-2 border-rose-400/20 p-8 rounded-2xl space-y-4">
-              <h3 className="text-2xl font-black uppercase tracking-tight text-rose-500 dark:text-rose-450">
+              <h3 className="text-2xl font-black uppercase tracking-tight text-rose-500 dark:text-rose-400">
                 Our Mission
               </h3>
               <p className="text-stone-700 dark:text-stone-300 text-base sm:text-lg leading-relaxed font-semibold">
@@ -83,7 +83,7 @@ export const AboutMissionV2: React.FC = () => {
 
           {/* Right Column: Bolder, Photo-Realistic Image Masonry Collage */}
           <div className="lg:col-span-7 space-y-8">
-            <h3 className="text-2xl font-black uppercase tracking-tight border-b-2 border-stone-200 dark:border-stone-850 pb-3">
+            <h3 className="text-2xl font-black uppercase tracking-tight border-b-2 border-stone-200 dark:border-stone-800 pb-3">
               Our Services In Action
             </h3>
 
@@ -92,7 +92,7 @@ export const AboutMissionV2: React.FC = () => {
               {images.map((img, idx) => (
                 <div
                   key={idx}
-                  className={`group relative overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-850 shadow-md ${
+                  className={`group relative overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800 shadow-md ${
                     idx === 0 ? "sm:col-span-2 aspect-[16/10]" : "aspect-square"
                   }`}
                 >
