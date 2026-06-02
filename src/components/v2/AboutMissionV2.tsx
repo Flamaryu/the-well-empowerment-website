@@ -24,26 +24,26 @@ export const AboutMissionV2: React.FC = () => {
   ];
 
   return (
-    <section id="about-v2" className="py-24 bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 transition-colors duration-300 relative overflow-hidden">
+    <section id="about-v2" className="py-24 bg-cream-base dark:bg-charcoal-bg text-charcoal-base dark:text-cream-base transition-colors duration-300 relative overflow-hidden">
       
       {/* Background decorations */}
-      <div className="absolute top-10 left-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-10 right-10 w-96 h-96 bg-rose-400/5 rounded-full blur-3xl"></div>
+      <div className="absolute top-10 left-10 w-96 h-96 bg-teal-primary/5 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-10 right-10 w-96 h-96 bg-charcoal-base/5 rounded-full blur-3xl"></div>
 
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
+          <span className="text-xs font-bold uppercase tracking-widest text-teal-dark dark:text-teal-accent bg-teal-primary/10 px-3 py-1 rounded-full border border-teal-primary/20">
             Our Purpose & Vision
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-stone-900 dark:text-stone-50">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-charcoal-base dark:text-cream-base">
             Rooted in Growth, Open to All
           </h2>
-          <p className="text-stone-600 dark:text-stone-400 text-sm sm:text-base font-semibold max-w-xl mx-auto uppercase tracking-wide">
+          <p className="text-charcoal-text dark:text-cream-alt text-sm sm:text-base font-semibold max-w-xl mx-auto uppercase tracking-wide">
             Empowering community men and women to stand tall together.
           </p>
-          <div className="h-1.5 w-16 bg-gradient-to-r from-emerald-700 to-rose-500 mx-auto rounded-full mt-4"></div>
+          <div className="h-1.5 w-16 bg-gradient-to-r from-teal-primary to-teal-dark mx-auto rounded-full mt-4"></div>
         </div>
 
         {/* Bolder, High-Contrast Layout split */}
@@ -53,28 +53,28 @@ export const AboutMissionV2: React.FC = () => {
           <div className="lg:col-span-5 space-y-12">
             
             {/* Identity display with color block */}
-            <div className="bg-emerald-500/5 border-2 border-emerald-700/20 p-8 rounded-2xl space-y-4">
-              <h3 className="text-2xl font-black uppercase tracking-tight text-emerald-700 dark:text-emerald-400">
+            <div className="bg-teal-primary/5 border-2 border-teal-primary/20 p-8 rounded-2xl space-y-4">
+              <h3 className="text-2xl font-black uppercase tracking-tight text-teal-primary dark:text-teal-accent">
                 Who We Are
               </h3>
-              <p className="text-stone-700 dark:text-stone-300 text-base sm:text-lg leading-relaxed font-semibold">
+              <p className="text-charcoal-text dark:text-cream-alt text-base sm:text-lg leading-relaxed font-semibold">
                 The Well Empowerment Association is a registered 501(c)(3) nonprofit built to uplift our neighbors. We provide holistic support, educational resources, and emotional sanctuaries where both men and women find strength and build self-reliance.
               </p>
             </div>
 
             {/* Mission statement display with color block */}
-            <div className="bg-rose-500/5 border-2 border-rose-400/20 p-8 rounded-2xl space-y-4">
-              <h3 className="text-2xl font-black uppercase tracking-tight text-rose-500 dark:text-rose-400">
+            <div className="bg-cream-alt dark:bg-charcoal-card border-2 border-cream-border dark:border-charcoal-border p-8 rounded-2xl space-y-4">
+              <h3 className="text-2xl font-black uppercase tracking-tight text-teal-dark dark:text-teal-accent">
                 Our Mission
               </h3>
-              <p className="text-stone-700 dark:text-stone-300 text-base sm:text-lg leading-relaxed font-semibold">
+              <p className="text-charcoal-text dark:text-cream-alt text-base sm:text-lg leading-relaxed font-semibold">
                 To cultivate an inclusive environment where men and women are equipped with life skills, constructive mentorship, and emotional safety. By supporting each person, we foster resilient households and seed collective leadership across our entire community.
               </p>
             </div>
 
             {/* Quick statement */}
-            <div className="border-l-4 border-emerald-700 dark:border-emerald-400 pl-4 py-1">
-              <p className="text-stone-500 dark:text-stone-400 italic text-sm font-bold uppercase tracking-wider">
+            <div className="border-l-4 border-teal-primary dark:border-teal-accent pl-4 py-1">
+              <p className="text-charcoal-text dark:text-cream-alt italic text-sm font-bold uppercase tracking-wider">
                 "We fill the well of potential so that every resident can overflow with strength."
               </p>
             </div>
@@ -83,7 +83,7 @@ export const AboutMissionV2: React.FC = () => {
 
           {/* Right Column: Bolder, Photo-Realistic Image Masonry Collage */}
           <div className="lg:col-span-7 space-y-8">
-            <h3 className="text-2xl font-black uppercase tracking-tight border-b-2 border-stone-200 dark:border-stone-800 pb-3">
+            <h3 className="text-2xl font-black uppercase tracking-tight border-b-2 border-cream-border dark:border-charcoal-border pb-3">
               Our Services In Action
             </h3>
 
@@ -92,7 +92,7 @@ export const AboutMissionV2: React.FC = () => {
               {images.map((img, idx) => (
                 <div
                   key={idx}
-                  className={`group relative overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800 shadow-md ${
+                  className={`group relative overflow-hidden rounded-2xl border border-cream-border dark:border-charcoal-border shadow-md ${
                     idx === 0 ? "sm:col-span-2 aspect-[16/10]" : "aspect-square"
                   }`}
                 >
@@ -106,11 +106,11 @@ export const AboutMissionV2: React.FC = () => {
                   />
                   
                   {/* High contrast dark gradient overlay on hover */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/40 to-transparent opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <span className="text-rose-400 font-extrabold uppercase tracking-widest text-xs mb-1">
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal-bg via-charcoal-base/40 to-transparent opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                    <span className="text-teal-accent font-extrabold uppercase tracking-widest text-xs mb-1">
                       {img.label}
                     </span>
-                    <h4 className="text-stone-50 font-black text-lg sm:text-xl uppercase tracking-tight leading-tight">
+                    <h4 className="text-cream-base font-black text-lg sm:text-xl uppercase tracking-tight leading-tight">
                       {img.desc}
                     </h4>
                   </div>

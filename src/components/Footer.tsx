@@ -2,7 +2,10 @@ import React from "react";
 
 export const Footer: React.FC = () => {
   const handleScroll = (id: string) => {
-    const section = document.getElementById(id);
+    let section = document.getElementById(id);
+    if (!section && id === "mission") {
+      section = document.getElementById("about-v2");
+    }
     if (section) {
       section.scrollIntoView({ behavior: "smooth" });
     }

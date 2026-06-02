@@ -6,6 +6,24 @@
   --animate-bounce-slow: bounce-slow 3s infinite;
   --animate-shake: shake 0.4s ease-in-out;
 
+  /* Custom Palette for V2 (Teal, Cream, Charcoal) */
+  --color-teal-primary: #0d9488;
+  --color-teal-dark: #0f766e;
+  --color-teal-light: #e6f5f5;
+  --color-teal-hover: #115e59;
+  --color-teal-accent: #2dd4bf;
+
+  --color-cream-base: #fcfaf6;
+  --color-cream-alt: #f5efe6;
+  --color-cream-border: #ebe3d7;
+  --color-cream-light: #faf8f5;
+
+  --color-charcoal-base: #1c1d1f;
+  --color-charcoal-bg: #121314;
+  --color-charcoal-card: #1e2022;
+  --color-charcoal-border: #2e3033;
+  --color-charcoal-text: #374151;
+
   @keyframes fade-in {
     from {
       opacity: 0;
@@ -78,10 +96,11 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2e7d32;
+  background: #0f766e;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1b5e20;
+  background: #115e59;
 }
+
